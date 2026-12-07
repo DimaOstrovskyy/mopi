@@ -1,0 +1,60 @@
+.item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 15px;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  background-color: #f9fafb;
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.item:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  transform: translateY(-2px);
+}
+
+.item div {
+  min-width: 0;
+}
+
+.item p {
+  margin: 4px 0;
+  overflow-wrap: anywhere;
+  font-size: 14px;
+}
+
+.item p:first-child {
+  font-weight: 600;
+  color: #222;
+}
+
+.item p:last-child {
+  color: #6b7280;
+}
+
+.item button {
+  flex-shrink: 0;
+  padding: 9px 13px;
+  border: none;
+  border-radius: 7px;
+  background-color: #ef4444;
+  color: white;
+  font-size: 13px;
+  transition: background-color 0.2s;
+}
+
+.item button:hover {
+  background-color: #dc2626;
+}
+
+@media (max-width: 400px) {
+  .item {
+    padding: 10px;
+  }
+
+  .item button {
+    padding: 8px 10px;
+  }
+}
